@@ -1,0 +1,54 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Calificación de un conductor a un pasajero",
+    "required": [
+      "id_viaje",
+      "id_conductor",
+      "nombre_conductor",
+      "id_pasajero",
+      "nombre_pasajero",
+      "calificacion",
+      "fecha_creacion"
+    ],
+    "properties": {
+      "id_viaje": {
+        "bsonType": "number",
+        "minimum": 1
+      },
+      "id_conductor": {
+        "bsonType": "number",
+        "minimum": 1
+      },
+      "nombre_conductor": {
+        "bsonType": "string",
+        "minLength": 1
+      },
+      "id_pasajero": {
+        "bsonType": "number",
+        "minimum": 1
+      },
+      "nombre_pasajero": {
+        "bsonType": "string",
+        "minLength": 1
+      },
+      "calificacion": {
+        "enum": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "comentario": {
+        "bsonType": "string",
+        "maxLength": 300,
+        "description": "opcional y breve"
+      },
+      "fecha_creacion": {
+        "bsonType": "date"
+      }
+    }
+  }
+}
